@@ -1,0 +1,88 @@
+/* DemoPage.module.css */
+
+/* The outer container that centers all content on the screen */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #333;
+}
+
+/* Style for the header area of the page */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #111;
+  margin: 0 0 0.5rem 0;
+}
+
+.header p {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Card-like boxes for testing each component individually */
+.testSection {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.testSection h2 {
+  font-size: 1.5rem;
+  margin: 0 0 0.5rem 0;
+  color: #222;
+}
+
+/* Descriptions written below the headings */
+.description {
+  color: #666;
+  margin: 0 0 1.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* A horizontal row container to show off buttons or badges side-by-side */
+.playground {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+/* Helper class to restrict the width of the input block */
+.inputArea {
+  max-width: 400px;
+  margin-bottom: 1rem;
+}
+
+/* Highlight text used to show interaction states (e.g. click counts, typed values) */
+.infoText {
+  margin-top: 1.25rem;
+  padding: 0.75rem 1rem;
+  background-color: #f7f9fa;
+  border-left: 4px solid #0066cc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Simple responsive rules for mobile screens */
+@media (max-width: 600px) {
+  .playground {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

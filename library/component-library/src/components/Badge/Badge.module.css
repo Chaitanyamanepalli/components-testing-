@@ -1,0 +1,68 @@
+.badge {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.badge[data-size="small"] {
+  font-size: 0.74rem;
+  padding: 0.34rem 0.65rem;
+}
+
+.badge[data-size="medium"] {
+  font-size: 0.82rem;
+  padding: 0.45rem 0.78rem;
+}
+
+.badge[data-size="large"] {
+  font-size: 0.9rem;
+  padding: 0.58rem 0.92rem;
+}
+
+.badge[data-color="neutral"] {
+  background: rgba(15, 23, 42, 0.08);
+  border-color: rgba(148, 163, 184, 0.18);
+  color: #334155;
+}
+
+.badge[data-color="blue"] {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: rgba(37, 99, 235, 0.16);
+  color: #1d4ed8;
+}
+
+.badge[data-color="green"] {
+  background: rgba(22, 163, 74, 0.12);
+  border-color: rgba(22, 163, 74, 0.18);
+  color: #15803d;
+}
+
+.badge[data-color="amber"] {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.18);
+  color: #b45309;
+}
+
+.badge[data-color="red"] {
+  background: rgba(220, 38, 38, 0.12);
+  border-color: rgba(220, 38, 38, 0.18);
+  color: #b91c1c;
+}
+
+.badge[data-color="violet"] {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.18);
+  color: #4338ca;
+}
+
+.badge[data-color="slate"] {
+  background: rgba(100, 116, 139, 0.14);
+  border-color: rgba(100, 116, 139, 0.18);
+  color: #475569;
+}

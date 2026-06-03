@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light;
+  font-family:
+    "Segoe UI Variable",
+    "Segoe UI",
+    "Aptos",
+    "Inter",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --page-bg: #f3f6fb;
+  --page-surface: rgba(255, 255, 255, 0.82);
+  --page-border: rgba(148, 163, 184, 0.18);
+  --page-text: #0f172a;
+  --page-muted: #64748b;
+  --page-accent: #4f46e5;
+}
+
+html {
+  background: var(--page-bg);
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(79, 70, 229, 0.14), transparent 34%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.11), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #edf3fb 100%);
+  color: var(--page-text);
+  margin: 0;
+  min-width: 320px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(79, 70, 229, 0.18);
+  color: #0f172a;
+}
